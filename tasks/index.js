@@ -1,0 +1,1 @@
+exports.fund = require("./deploy_fund")
